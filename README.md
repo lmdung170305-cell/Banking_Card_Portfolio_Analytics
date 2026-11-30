@@ -17,8 +17,6 @@ Four CSV files loaded into SQL Server. Data period: 01/01/2022 – 31/10/2024.
 
 ## Repository Structure
 
-## Repository Structure
-
 ```
 .
 ├── DataSets/                                      # Raw dataset files
