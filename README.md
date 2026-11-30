@@ -2,7 +2,7 @@
 
 Analysis of card data from the Xóm Dataset banking schema: a US retail bank that also issues credit cards, serving 2,000+ individual customers with a diverse card portfolio (Visa, Mastercard, Amex, Discover) across Credit / Debit / Prepaid types. The project goes from raw data to a set of T-SQL business queries and a Power BI report, supporting the Board, Marketing, Cards/Closure, Risk/Fraud and Geographic teams.
 
-<p align="center"> <img src="images/overview.png" alt="Overview dashboard" width="700"> <br> <em>The decline in 2024 reflects 10 months of data, not a drop in spending.</em> </p>
+<p align="center"> <img src="images/overview.png" alt="Overview dashboard" width="700"> 
 
 ## Dataset
 
@@ -55,7 +55,7 @@ The business questions cover: total transactions, top cities, credit score distr
 - Valid spend is stable at about **$221K per month** in all three years. The downward line in 2024 is only because 2024 has 10 months of data.
 - The top 10 merchant categories account for **57.56%** of spend. Service Stations is the largest (8.40%), followed by Money Transfer ($575.7K).
 - Card mix by count: Mastercard 52.21%, Visa 37.85%, Amex 6.54%, Discover 3.40%. Amex is small but spends the most per active card (about $11.6K) and has the highest 30-day utilization (4.12%).
-<p align="center"> <img src="images/card_portfolio.png" alt="Card Portfolio dashboard" width="700"> <br> <em>Dormant cards include 5,006 cards of customers with no transaction data. See Data Notes.</em> </p>
+<p align="center"> <img src="images/card_portfolio.png" alt="Card Portfolio dashboard" width="700">
 
 **Payments and errors**
 
