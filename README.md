@@ -2,6 +2,8 @@
 
 Analysis of card data from the **Xóm Dataset** banking schema: a US retail bank that also issues credit cards, serving 2,000+ individual customers with a diverse card portfolio (Visa, Mastercard, Amex, Discover) across Credit / Debit / Prepaid types. The project goes from raw data to a set of T-SQL business queries and a Power BI report, supporting the Board, Marketing, Cards/Closure, Risk/Fraud and Geographic teams.
 
+![Overview dashboard](images/overview.png)
+
 ## Dataset
 
 Four CSV files loaded into SQL Server. Data period: 01/01/2022 – 31/10/2024.
@@ -49,6 +51,8 @@ The business questions cover: total transactions, top cities, credit score distr
 - The top 10 merchant categories account for **57.56%** of spend. Service Stations is the largest (8.40%), followed by Money Transfer ($575.7K).
 - Card mix by count: Mastercard 52.21%, Visa 37.85%, Amex 6.54%, Discover 3.40%. Amex is small but spends the most per active card (about $11.6K) and has the highest 30-day utilization (4.12%).
 
+![Card Portfolio dashboard](images/card_portfolio.png)
+
 **Payments and errors**
 - The transaction error rate is **1.74%**, and 64.4% of errors are *Insufficient Balance*, not system failures. Declined transactions for this reason total about $129.2K.
 - Online payments have the highest error rate (2.50%), and 53.7% of online errors come from wrong card details.
@@ -57,13 +61,19 @@ The business questions cover: total transactions, top cities, credit score distr
 - Credit score is almost unrelated to spend (r = 0.007); income relates much more strongly (r = 0.47).
 - Active credit cards use only **2.94%** of their limit in 30 days. This is spend over limit, not outstanding balance, so it is not a measure of repayment risk.
 
+![Customer & Credit dashboard](images/customer_credit.png)
+
 **Risk and churn**
 - Churn is very low: 285 of 303 active customers (94.1%) transacted in the last 7 days, and only 3 have been silent for 30+ days.
 - The multi-state rule flags 22 days ($8,877.63), about 7 cases per year, so each case can be verified manually.
 - The 5.00% outlier rate is a result of the P95 threshold per MCC, not a fraud rate.
 
+![Risk Signals dashboard](images/risk_signals.png)
+
 **Geography**
 - Ranked by transaction count, Houston and North Hollywood lead. But North Hollywood has only 4 customers and Yorba Linda only 1, while Las Vegas has 117 customers with an average ticket of $89.40. Campaign locations should be chosen by unique customers, not by transaction count.
+
+![Merchant & Geography dashboard](images/merchant_geography.png)
 
 **Refunds**
 - Refunds make up 11.1% of gross spend and are concentrated in two categories (Miscellaneous Food Stores and Service Stations). Net of refunds, Money Transfer becomes the largest category.
