@@ -16,16 +16,22 @@ Four CSV files loaded into SQL Server. Data period: 01/01/2022 – 31/10/2024.
 | `codes` | 109 codes | Maps MCC codes to merchant category names |
 
 ## Repository Structure
+
+## Repository Structure
+
+```
 .
-├── BANKING.sql                                  # 15 business queries (Q1–Q15) and views
-├── Banking.pbix                                 # Power BI report (6 pages)
+├── DataSets/                                      # Raw dataset files
+│   ├── banking_cards.csv
+│   ├── codes.csv
+│   ├── transactions.csv
+│   └── users.csv
+├── images/                                        # Dashboard screenshots used in this README
+├── BANKING.sql                                    # 15 business queries (Q1-Q15) and views
+├── Banking.pbix                                   # Power BI report (6 pages)
 ├── README.md
-├── Xom Bank - Card Portfolio Handover.pptx      # Executive handover presentation
-├── images/                                      # Dashboard screenshots used in this README
-├── banking_cards.csv
-├── codes.csv
-├── transactions.csv
-└── users.csv
+└── Xom Bank - Card Portfolio Handover.pptx        # Executive handover presentation
+```
 
 ## SQL Queries (Q1–Q15)
 
